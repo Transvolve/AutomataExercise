@@ -1,0 +1,27 @@
+# Build outputs
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+
+# User-specific files
+*.csproj.user
+*.suo
+*.user
+.vs/
+
+# IDE
+.idea/
+*.DotSettings.user
+
+# Logs (runtime artifacts)
+App1.log
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# NuGet
+packages/
+*.nupkg

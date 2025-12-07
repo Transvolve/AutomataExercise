@@ -1,0 +1,25 @@
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+C:\Users\mpanc\Documents\GitHub\AutomataExercise\AutomataProject\Automata.Tests\MSTestSettings.cs(1,12): error CS0246: The type or namespace name 'ParallelizeAttribute' could not be found (are you missing a using directive or an assembly reference?) [C:\Users\mpanc\Documents\GitHub\AutomataExercise\AutomataProject\Automata.Tests\Automata.Tests.csproj]
+C:\Users\mpanc\Documents\GitHub\AutomataExercise\AutomataProject\Automata.Tests\MSTestSettings.cs(1,12): error CS0246: The type or namespace name 'Parallelize' could not be found (are you missing a using directive or an assembly reference?) [C:\Users\mpanc\Documents\GitHub\AutomataExercise\AutomataProject\Automata.Tests\Automata.Tests.csproj]
+C:\Users\mpanc\Documents\GitHub\AutomataExercise\AutomataProject\Automata.Tests\MSTestSettings.cs(1,32): error CS0103: The name 'ExecutionScope' does not exist in the current context [C:\Users\mpanc\Documents\GitHub\AutomataExercise\AutomataProject\Automata.Tests\Automata.Tests.csproj]
+C:\Users\mpanc\Documents\GitHub\AutomataExercise\AutomataProject\Automata.Tests\Test1.cs(3,2): error CS0246: The type or namespace name 'TestClassAttribute' could not be found (are you missing a using directive or an assembly reference?) [C:\Users\mpanc\Documents\GitHub\AutomataExercise\AutomataProject\Automata.Tests\Automata.Tests.csproj]
+C:\Users\mpanc\Documents\GitHub\AutomataExercise\AutomataProject\Automata.Tests\Test1.cs(3,2): error CS0246: The type or namespace name 'TestClass' could not be found (are you missing a using directive or an assembly reference?) [C:\Users\mpanc\Documents\GitHub\AutomataExercise\AutomataProject\Automata.Tests\Automata.Tests.csproj]
+C:\Users\mpanc\Documents\GitHub\AutomataExercise\AutomataProject\Automata.Tests\Test1.cs(6,6): error CS0246: The type or namespace name 'TestMethodAttribute' could not be found (are you missing a using directive or an assembly reference?) [C:\Users\mpanc\Documents\GitHub\AutomataExercise\AutomataProject\Automata.Tests\Automata.Tests.csproj]
+C:\Users\mpanc\Documents\GitHub\AutomataExercise\AutomataProject\Automata.Tests\Test1.cs(6,6): error CS0246: The type or namespace name 'TestMethod' could not be found (are you missing a using directive or an assembly reference?) [C:\Users\mpanc\Documents\GitHub\AutomataExercise\AutomataProject\Automata.Tests\Automata.Tests.csproj]
+
+Build FAILED.
+
+C:\Users\mpanc\Documents\GitHub\AutomataExercise\AutomataProject\Automata.Tests\MSTestSettings.cs(1,12): error CS0246: The type or namespace name 'ParallelizeAttribute' could not be found (are you missing a using directive or an assembly reference?) [C:\Users\mpanc\Documents\GitHub\AutomataExercise\AutomataProject\Automata.Tests\Automata.Tests.csproj]
+C:\Users\mpanc\Documents\GitHub\AutomataExercise\AutomataProject\Automata.Tests\MSTestSettings.cs(1,12): error CS0246: The type or namespace name 'Parallelize' could not be found (are you missing a using directive or an assembly reference?) [C:\Users\mpanc\Documents\GitHub\AutomataExercise\AutomataProject\Automata.Tests\Automata.Tests.csproj]
+C:\Users\mpanc\Documents\GitHub\AutomataExercise\AutomataProject\Automata.Tests\MSTestSettings.cs(1,32): error CS0103: The name 'ExecutionScope' does not exist in the current context [C:\Users\mpanc\Documents\GitHub\AutomataExercise\AutomataProject\Automata.Tests\Automata.Tests.csproj]
+C:\Users\mpanc\Documents\GitHub\AutomataExercise\AutomataProject\Automata.Tests\Test1.cs(3,2): error CS0246: The type or namespace name 'TestClassAttribute' could not be found (are you missing a using directive or an assembly reference?) [C:\Users\mpanc\Documents\GitHub\AutomataExercise\AutomataProject\Automata.Tests\Automata.Tests.csproj]
+C:\Users\mpanc\Documents\GitHub\AutomataExercise\AutomataProject\Automata.Tests\Test1.cs(3,2): error CS0246: The type or namespace name 'TestClass' could not be found (are you missing a using directive or an assembly reference?) [C:\Users\mpanc\Documents\GitHub\AutomataExercise\AutomataProject\Automata.Tests\Automata.Tests.csproj]
+C:\Users\mpanc\Documents\GitHub\AutomataExercise\AutomataProject\Automata.Tests\Test1.cs(6,6): error CS0246: The type or namespace name 'TestMethodAttribute' could not be found (are you missing a using directive or an assembly reference?) [C:\Users\mpanc\Documents\GitHub\AutomataExercise\AutomataProject\Automata.Tests\Automata.Tests.csproj]
+C:\Users\mpanc\Documents\GitHub\AutomataExercise\AutomataProject\Automata.Tests\Test1.cs(6,6): error CS0246: The type or namespace name 'TestMethod' could not be found (are you missing a using directive or an assembly reference?) [C:\Users\mpanc\Documents\GitHub\AutomataExercise\AutomataProject\Automata.Tests\Automata.Tests.csproj]
+    0 Warning(s)
+    7 Error(s)
+
+Time Elapsed 00:00:02.56
+
+Workload updates are available. Run `dotnet workload list` for more information.
